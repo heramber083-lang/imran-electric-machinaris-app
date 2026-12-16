@@ -50,7 +50,7 @@ Features
 - Owner and Staff Chat
 - Private Staff-to-Staff Chat
 - Image, PDF and File Sharing
-
+-Rapist 
 8. Additional Features
 
 - PDF Invoice
@@ -59,5 +59,5 @@ Features
 - Customizable Dashboard
 - Local and Online Backup
 - Multi-Device Support
-
+- I love you
 Developed for Imran Electric and Machinaris.
